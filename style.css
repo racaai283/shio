@@ -1,0 +1,164 @@
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  background: black;
+  color: white;
+  overflow-x: hidden;
+  font-weight: 800;
+}
+
+/* PARTICLES */
+#particles {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+}
+
+/* LOADER */
+#loader {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+/* LAYOUT */
+.container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* PAGES */
+.page {
+  display: none;
+  min-height: 100vh;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* CARD */
+.card {
+  width: 90%;
+  max-width: 500px;
+  padding: 20px;
+
+  border: 1px solid cyan;
+  border-radius: 15px;
+
+  text-align: center;
+}
+
+/* MENU */
+.menu {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* BUTTONS */
+button {
+  padding: 15px;
+  font-size: 18px;
+  font-weight: 800;
+
+  background: transparent;
+  border: 2px solid cyan;
+  color: cyan;
+
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: cyan;
+  color: black;
+}
+
+/* BACK BUTTON */
+.back {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+}
+
+/* MUSIC PLAYER */
+.music-player {
+  width: 340px;
+  padding: 12px;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  border: 1px solid cyan;
+  border-radius: 15px;
+}
+
+/* album */
+.album {
+  width: 45px;
+  height: 45px;
+  border-radius: 8px;
+  border: 1px solid cyan;
+}
+
+/* text */
+.song-info {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.song-title {
+  font-size: 14px;
+  margin: 0;
+}
+
+.song-artist {
+  font-size: 11px;
+  opacity: 0.7;
+  margin: 0;
+}
+
+/* mute button */
+.mute-btn {
+  width: 40px;
+  height: 40px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 8px;
+  border: 1px solid cyan;
+
+  background: transparent;
+  color: cyan;
+
+  cursor: pointer;
+
+  font-size: 18px;
+  line-height: 1;
+  padding: 0;
+  overflow: hidden;
+}
+
+.mute-btn:hover {
+  background: cyan;
+  color: black;
+}
+
+/* volume */
+#volumeSlider {
+  width: 80px;
+}
